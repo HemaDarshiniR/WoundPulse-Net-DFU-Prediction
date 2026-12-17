@@ -4,6 +4,12 @@
 ## Project Overview
 This project uses deep learning to classify Diabetic Foot Ulcer (DFU) images using DenseNet121.
 
+## 🚀 Live Demo
+
+**Try WoundPulse-Net:** [Launch Application](https://woundpulse-net-dfu-prediction-hxnxhpvkhu6e5n8b8fluvj.streamlit.app/#analyze)
+
+Experience diabetic foot ulcer severity classification (Grade 1–4) using our deep learning model.
+
 ## Objectives
 - Classify diabetic foot ulcer images.
 - Apply image preprocessing and augmentation.
